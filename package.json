@@ -1,0 +1,31 @@
+{
+  "name": "text-summarizer",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "backend/server.mjs",
+  "scripts": {
+    "start": "concurrently \"npm run start --prefix backend\" \"npm run start --prefix frontend\"",
+    "backend": "node ./backend/server.mjs",
+    "frontend": "npm start --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "test": "npm test --prefix frontend -- --watchAll=false"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.16.0",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-fileupload": "^1.5.2",
+    "multer": "^2.1.1",
+    "openai": "^6.37.0",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}
